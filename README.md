@@ -1,8 +1,7 @@
 Chat With Page:
 
 GitHub Link:
-  (https://github.com/Kkirythika/chat-page.git)
-
+(https://github.com/Kkirythika/chat-with-page.git)
 
 Project Overview:
 
