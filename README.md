@@ -40,19 +40,18 @@ The AI is restricted to answer strictly from the provided webpage content.
 
 To test this project:
 
-1. Visit https://openrouter.ai
-2. Create an account or log in
-3. Go to Dashboard
-4. Click “Create API Key”
-5. Copy the generated key
-6. Create a file named .env in the project root folder
-7. Add the following line:
+* Visit https://openrouter.ai
+* Create an account or log in
+* Go to Dashboard
+* Click “Create API Key”
+* Copy the generated key
+* Create a file named .env in the project root folder
+* Add the following line:
 
    REACT_APP_OPENROUTER_KEY=your_generated_api_key_here
 
-8. Save the file
-9. Restart the React development server
-
+* Save the file
+* Restart the React development server
 
 4. Important Security Note:
 
@@ -69,7 +68,7 @@ Or accessed securely using:
 The .env file is added to .gitignore so that it is not uploaded to the public GitHub repository.
 
 
-5. Acceptance Criteria Verification
+5. Acceptance Criteria Verification:
 
 ✔ The Chat UI matches the visual style (colors and fonts) of the existing page.  
 ✔ The sidebar opens and closes smoothly with CSS transition.  
